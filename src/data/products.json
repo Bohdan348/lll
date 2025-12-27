@@ -1,0 +1,646 @@
+[
+  {
+    "id": "gate-valve-wcb-150",
+    "name": "Wedge Gate Valve - WCB",
+    "slug": "gate-valve-wcb-150",
+    "category": "Gate Valves",
+    "shortDescription": "Heavy-duty wedge gate valve for on/off service",
+    "description": "Carbon steel wedge gate valve with bolted bonnet design. Ideal for isolation service in oil, gas, and general industrial applications. Rising stem design with outside screw and yoke (OS&Y) configuration.",
+    "features": [
+      "Bolted bonnet construction",
+      "Rising stem OS&Y design",
+      "Solid wedge disc",
+      "ASME B16.34 compliance (confirm)",
+      "API 600 standards (confirm)",
+      "Backseat feature for packing maintenance"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 2500",
+      "sizeRange": "2\" - 48\"",
+      "material": "WCB Carbon Steel, CF8M Stainless Steel",
+      "endConnections": "Flanged (RF/RTJ), Butt Weld",
+      "temperature": "-29°C to 425°C",
+      "standards": "API 600, ASME B16.34, BS 1414 (confirm)"
+    },
+    "applications": [
+      "Oil & Gas pipelines",
+      "Refinery process units",
+      "Power generation",
+      "Water treatment",
+      "General industrial"
+    ],
+    "image": "/images/products/gate-valve.jpg"
+  },
+  {
+    "id": "ball-valve-floating-150",
+    "name": "Floating Ball Valve",
+    "slug": "ball-valve-floating-150",
+    "category": "Ball Valves",
+    "shortDescription": "Two-piece floating ball valve for tight shut-off",
+    "description": "Floating ball valve with full bore or reduced bore design. Features PTFE or reinforced PTFE seats for tight shut-off. Suitable for oil, gas, and chemical service.",
+    "features": [
+      "Full or reduced bore",
+      "Fire-safe design (API 607) (confirm)",
+      "Blow-out proof stem",
+      "Anti-static device",
+      "NACE MR0175 compliance available (confirm)",
+      "ISO 5211 mounting pad"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 600",
+      "sizeRange": "1/2\" - 12\"",
+      "material": "WCB, CF8M, Duplex SS",
+      "endConnections": "Flanged, Threaded, Butt Weld, Socket Weld",
+      "temperature": "-29°C to 200°C",
+      "standards": "API 6D, ASME B16.34, ISO 17292 (confirm)"
+    },
+    "applications": [
+      "Oil & Gas production",
+      "Chemical processing",
+      "LNG/LPG service",
+      "Natural gas distribution",
+      "Offshore platforms"
+    ],
+    "image": "/images/products/ball-valve.jpg"
+  },
+  {
+    "id": "ball-valve-trunnion-300",
+    "name": "Trunnion Mounted Ball Valve",
+    "slug": "ball-valve-trunnion-300",
+    "category": "Ball Valves",
+    "shortDescription": "Heavy-duty trunnion ball valve for high-pressure service",
+    "description": "Trunnion mounted ball valve designed for high-pressure and large diameter applications. Ball is supported at top and bottom to handle higher pressure drops and larger sizes.",
+    "features": [
+      "Double piston effect sealing",
+      "Fire-safe design (API 607) (confirm)",
+      "Emergency sealant injection",
+      "Low operating torque",
+      "NACE MR0175/ISO 15156 compliance available (confirm)",
+      "Gear operator ready"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 2500",
+      "sizeRange": "2\" - 60\"",
+      "material": "WCB, 316SS, Duplex, Super Duplex",
+      "endConnections": "Flanged (RF/RTJ), Butt Weld",
+      "temperature": "-46°C to 232°C",
+      "standards": "API 6D, API 608, ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Pipeline transmission",
+      "Subsea applications",
+      "High-pressure gas service",
+      "Critical shut-off applications",
+      "Refinery & petrochemical"
+    ],
+    "image": "/images/products/trunnion-ball-valve.jpg"
+  },
+  {
+    "id": "butterfly-valve-wafer-150",
+    "name": "Wafer Butterfly Valve",
+    "slug": "butterfly-valve-wafer-150",
+    "category": "Butterfly Valves",
+    "shortDescription": "Compact wafer-style butterfly valve for space-limited installations",
+    "description": "Concentric butterfly valve with wafer design for installation between flanges. Features resilient seat or metal seat options. Economical solution for large bore applications.",
+    "features": [
+      "Compact wafer design",
+      "Bi-directional sealing",
+      "Resilient EPDM/NBR/Viton seats",
+      "Stainless steel disc",
+      "ISO 5211 actuator mount",
+      "Bubble-tight shut-off"
+    ],
+    "specifications": {
+      "pressureClass": "PN 10/16, Class 150",
+      "sizeRange": "2\" - 72\"",
+      "material": "Ductile Iron, Carbon Steel, Stainless Steel",
+      "endConnections": "Wafer, Lug",
+      "temperature": "-10°C to 120°C",
+      "standards": "API 609, ISO 5752, MSS-SP-67 (confirm)"
+    },
+    "applications": [
+      "Water treatment",
+      "HVAC systems",
+      "General service",
+      "Chemical processing",
+      "Fire protection"
+    ],
+    "image": "/images/products/butterfly-valve.jpg"
+  },
+  {
+    "id": "butterfly-valve-high-performance",
+    "name": "High Performance Butterfly Valve",
+    "slug": "butterfly-valve-high-performance",
+    "category": "Butterfly Valves",
+    "shortDescription": "Triple offset butterfly valve for severe service",
+    "description": "Metal-seated triple offset butterfly valve for high-pressure, high-temperature applications. Zero leakage design with cone-seat interface. Suitable for steam and hot oil service.",
+    "features": [
+      "Triple offset design",
+      "Metal-to-metal seating",
+      "Zero leakage (API 598) (confirm)",
+      "Fire-safe certification (confirm)",
+      "Bidirectional shut-off",
+      "Torque-seated technology"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 900, PN 10 - 100",
+      "sizeRange": "3\" - 60\"",
+      "material": "Carbon Steel, Stainless Steel, Duplex",
+      "endConnections": "Wafer, Lug, Flanged",
+      "temperature": "-196°C to 815°C",
+      "standards": "API 609, ISO 5752, ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Steam service",
+      "Hot oil applications",
+      "Cryogenic service",
+      "Severe service applications",
+      "Power generation"
+    ],
+    "image": "/images/products/hp-butterfly-valve.jpg"
+  },
+  {
+    "id": "check-valve-swing-150",
+    "name": "Swing Check Valve",
+    "slug": "check-valve-swing-150",
+    "category": "Check Valves",
+    "shortDescription": "Swing check valve for horizontal flow prevention",
+    "description": "Full-featured swing check valve with bolted cap or pressure seal bonnet. Designed to prevent reverse flow in pipelines. Metal-to-metal or soft-seated options available.",
+    "features": [
+      "Full port flow",
+      "Renewable seat rings",
+      "Metal or soft seats",
+      "Bolted or pressure seal bonnet",
+      "ASME B16.34 compliance (confirm)",
+      "Optional external lever & weight"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 2500",
+      "sizeRange": "2\" - 48\"",
+      "material": "WCB, WC6, CF8M",
+      "endConnections": "Flanged (RF/RTJ), Butt Weld",
+      "temperature": "-29°C to 425°C",
+      "standards": "API 6D, ASME B16.34, BS 1868 (confirm)"
+    },
+    "applications": [
+      "Pump discharge protection",
+      "Pipeline applications",
+      "Boiler feed systems",
+      "Compressor stations",
+      "Refinery process"
+    ],
+    "image": "/images/products/swing-check-valve.jpg"
+  },
+  {
+    "id": "check-valve-wafer-dual-plate",
+    "name": "Dual Plate Wafer Check Valve",
+    "slug": "check-valve-wafer-dual-plate",
+    "category": "Check Valves",
+    "shortDescription": "Compact dual plate check valve for low headloss",
+    "description": "Spring-loaded dual plate wafer check valve. Compact design with minimal pressure drop. Ideal for installations with limited space and where low headloss is critical.",
+    "features": [
+      "Spring-assisted closure",
+      "Compact face-to-face",
+      "Minimal pressure drop",
+      "Reduces water hammer",
+      "Replaceable seat",
+      "Silent operation"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 600, PN 10 - 40",
+      "sizeRange": "2\" - 72\"",
+      "material": "Ductile Iron, Carbon Steel, Stainless Steel",
+      "endConnections": "Wafer, Lug",
+      "temperature": "-29°C to 232°C",
+      "standards": "API 594, ISO 5752 (confirm)"
+    },
+    "applications": [
+      "Pump protection",
+      "Water distribution",
+      "Condensate systems",
+      "Fire protection",
+      "General industrial"
+    ],
+    "image": "/images/products/dual-plate-check.jpg"
+  },
+  {
+    "id": "globe-valve-wcb-150",
+    "name": "Globe Valve - Flanged",
+    "slug": "globe-valve-wcb-150",
+    "category": "Globe Valves",
+    "shortDescription": "Throttling globe valve for flow regulation",
+    "description": "Standard globe valve with bolted bonnet construction. Excellent for throttling and flow regulation. Available with stellited seating surfaces for erosive service.",
+    "features": [
+      "Bolted bonnet design",
+      "Rising stem",
+      "Renewable seat & disc",
+      "Backseat functionality",
+      "ASME B16.34 compliance (confirm)",
+      "Stellite hardfacing available"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 2500",
+      "sizeRange": "1/2\" - 16\"",
+      "material": "WCB, WC6, CF8M",
+      "endConnections": "Flanged (RF/RTJ), Butt Weld, Socket Weld",
+      "temperature": "-29°C to 425°C",
+      "standards": "ASME B16.34, BS 1873 (confirm)"
+    },
+    "applications": [
+      "Throttling service",
+      "Steam applications",
+      "Cooling water",
+      "Chemical processing",
+      "Power plants"
+    ],
+    "image": "/images/products/globe-valve.jpg"
+  },
+  {
+    "id": "plug-valve-lubricated",
+    "name": "Lubricated Plug Valve",
+    "slug": "plug-valve-lubricated",
+    "category": "Plug Valves",
+    "shortDescription": "Lubricated plug valve for on/off and throttling service",
+    "description": "Lubricated plug valve with cylindrical or tapered plug. Sealant injection system maintains seal integrity. Suitable for frequent operation in on/off or throttling service.",
+    "features": [
+      "Sealant injection system",
+      "Non-rising stem",
+      "Multi-port configurations available",
+      "Low operating torque",
+      "Quick 90° on/off operation",
+      "Regular or inverted design"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 600",
+      "sizeRange": "1\" - 24\"",
+      "material": "WCB, CF8M, Alloy 20",
+      "endConnections": "Flanged, Threaded",
+      "temperature": "-29°C to 232°C",
+      "standards": "API 599, ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Slurry service",
+      "Corrosive media",
+      "High-cycle applications",
+      "Multi-way flow control",
+      "Refinery service"
+    ],
+    "image": "/images/products/plug-valve.jpg"
+  },
+  {
+    "id": "needle-valve-threaded",
+    "name": "Needle Valve",
+    "slug": "needle-valve-threaded",
+    "category": "Globe Valves",
+    "shortDescription": "Precision needle valve for fine flow control",
+    "description": "Instrument needle valve for precise flow regulation. Features hardened stem and seat for long service life. Ideal for gauge and instrument connections.",
+    "features": [
+      "Precision flow control",
+      "Hardened stem & seat",
+      "Panel mounting options",
+      "NPT or tube connections",
+      "Multiple body styles",
+      "Regulating stem design"
+    ],
+    "specifications": {
+      "pressureClass": "Up to 10,000 PSI",
+      "sizeRange": "1/8\" - 1\"",
+      "material": "316 Stainless Steel, Carbon Steel",
+      "endConnections": "Threaded (NPT), Tube Ends",
+      "temperature": "-54°C to 232°C",
+      "standards": "ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Instrument connections",
+      "Gauge isolation",
+      "Sampling systems",
+      "Flow metering",
+      "Laboratory applications"
+    ],
+    "image": "/images/products/needle-valve.jpg"
+  },
+  {
+    "id": "gate-valve-knife-wafer",
+    "name": "Knife Gate Valve - Wafer",
+    "slug": "gate-valve-knife-wafer",
+    "category": "Gate Valves",
+    "shortDescription": "Knife gate valve for slurry and pulp applications",
+    "description": "Uni-directional or bi-directional knife gate valve for slurry, pulp, and mining applications. Sharp-edged gate cuts through thick media. Resilient sleeve or metal seated options.",
+    "features": [
+      "Sharp-edged gate blade",
+      "Bi-directional sealing option",
+      "Resilient or metal seats",
+      "Full port opening",
+      "Non-clogging design",
+      "Manual or actuated"
+    ],
+    "specifications": {
+      "pressureClass": "Up to Class 150, PN 10",
+      "sizeRange": "2\" - 96\"",
+      "material": "Ductile Iron, Stainless Steel",
+      "endConnections": "Wafer, Lug",
+      "temperature": "-10°C to 80°C",
+      "standards": "TAPPI TIS-405 (confirm)"
+    },
+    "applications": [
+      "Slurry handling",
+      "Mining operations",
+      "Pulp & paper",
+      "Wastewater treatment",
+      "Fly ash service"
+    ],
+    "image": "/images/products/knife-gate-valve.jpg"
+  },
+  {
+    "id": "pressure-relief-valve-spring",
+    "name": "Spring Loaded Pressure Relief Valve",
+    "slug": "pressure-relief-valve-spring",
+    "category": "Safety Valves",
+    "shortDescription": "Spring-loaded safety relief valve for overpressure protection",
+    "description": "ASME Section VIII certified spring-loaded pressure relief valve. Protects equipment against overpressure. Available in conventional, balanced bellows, and pilot-operated designs.",
+    "features": [
+      "ASME Section VIII certified (confirm)",
+      "Conventional or bellows design",
+      "API 526 flanged connections (confirm)",
+      "Wide pressure range",
+      "Factory set & sealed",
+      "Various orifice sizes"
+    ],
+    "specifications": {
+      "pressureClass": "Set pressure: 15 PSI to 6000 PSI",
+      "sizeRange": "1/2\" x 3/4\" to 8\" x 10\"",
+      "material": "Carbon Steel, Stainless Steel, Exotic Alloys",
+      "endConnections": "Flanged (API 526), Threaded",
+      "temperature": "-45°C to 650°C",
+      "standards": "ASME Section VIII, API 520/526 (confirm)"
+    },
+    "applications": [
+      "Pressure vessels",
+      "Steam boilers",
+      "Compressor protection",
+      "Process equipment",
+      "Storage tanks"
+    ],
+    "image": "/images/products/relief-valve.jpg"
+  },
+  {
+    "id": "control-valve-globe-pneumatic",
+    "name": "Pneumatic Control Valve",
+    "slug": "control-valve-globe-pneumatic",
+    "category": "Control Valves",
+    "shortDescription": "Pneumatic globe control valve for automated process control",
+    "description": "Globe-style control valve with pneumatic diaphragm actuator. Provides precise flow control for process applications. Available with various trim designs for specific service conditions.",
+    "features": [
+      "Pneumatic actuator",
+      "Fail-safe operation",
+      "Balanced or unbalanced trim",
+      "Low noise trim available",
+      "Cavitation control",
+      "Positioner-ready"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 600",
+      "sizeRange": "1/2\" - 12\"",
+      "material": "WCB, CF8M, Alloy 20",
+      "endConnections": "Flanged, Butt Weld",
+      "temperature": "-29°C to 425°C",
+      "standards": "IEC 60534, ISA 75 (confirm)"
+    },
+    "applications": [
+      "Chemical processing",
+      "Oil & gas production",
+      "Pharmaceutical",
+      "Food & beverage",
+      "Utility systems"
+    ],
+    "image": "/images/products/control-valve.jpg"
+  },
+  {
+    "id": "strainer-y-type-150",
+    "name": "Y-Type Strainer",
+    "slug": "strainer-y-type-150",
+    "category": "Strainers",
+    "shortDescription": "Y-strainer for filtration and pipeline protection",
+    "description": "Y-pattern strainer for removal of debris from pipeline. Features blow-down connection for easy cleaning. Protects downstream equipment such as pumps, meters, and control valves.",
+    "features": [
+      "Self-cleaning blow-down",
+      "Removable screen",
+      "Various mesh sizes",
+      "Bolted or threaded cover",
+      "Pressure gauge taps",
+      "Compact design"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 600",
+      "sizeRange": "1/2\" - 24\"",
+      "material": "WCB, CF8M, Bronze",
+      "endConnections": "Flanged, Threaded, Socket Weld",
+      "temperature": "-29°C to 425°C",
+      "standards": "ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Pump suction protection",
+      "Meter protection",
+      "Control valve protection",
+      "Steam systems",
+      "General filtration"
+    ],
+    "image": "/images/products/y-strainer.jpg"
+  },
+  {
+    "id": "actuator-electric-quarter-turn",
+    "name": "Electric Quarter-Turn Actuator",
+    "slug": "actuator-electric-quarter-turn",
+    "category": "Actuators",
+    "shortDescription": "Electric actuator for ball, butterfly, and plug valves",
+    "description": "Multi-turn electric actuator with on/off or modulating control. Features fail-safe spring return option, local controls, and remote interface capability. NEMA 4X/IP67 environmental protection.",
+    "features": [
+      "On/off or modulating",
+      "Manual override",
+      "Local & remote control",
+      "Position indication",
+      "Torque limiting",
+      "Environmental protection NEMA 4X/IP67"
+    ],
+    "specifications": {
+      "pressureClass": "N/A",
+      "torqueRange": "50 Nm to 4000 Nm",
+      "powerSupply": "110-240VAC, 24VDC options",
+      "temperature": "-40°C to 70°C",
+      "standards": "ISO 5211, IEC 60529 (confirm)",
+      "sizeRange": "N/A",
+      "material": "N/A",
+      "endConnections": "N/A"
+    },
+    "applications": [
+      "Automated valve control",
+      "Remote operation",
+      "Process automation",
+      "Safety shutdown systems",
+      "Modulating control"
+    ],
+    "image": "/images/products/electric-actuator.jpg"
+  },
+  {
+    "id": "actuator-pneumatic-scotch-yoke",
+    "name": "Pneumatic Scotch Yoke Actuator",
+    "slug": "actuator-pneumatic-scotch-yoke",
+    "category": "Actuators",
+    "shortDescription": "Heavy-duty scotch yoke pneumatic actuator",
+    "description": "High-torque scotch yoke pneumatic actuator for quarter-turn valves. Fail-safe spring return available. Ideal for large ball and butterfly valves in critical applications. Excellent for SIS/ESD systems.",
+    "features": [
+      "High torque output",
+      "Fail-safe spring return",
+      "Compact design",
+      "Fast stroking speed",
+      "ISO 5211 mounting",
+      "SIL-rated options available (confirm)"
+    ],
+    "specifications": {
+      "pressureClass": "N/A",
+      "torqueRange": "500 Nm to 500,000 Nm",
+      "airSupply": "40-120 PSI",
+      "temperature": "-40°C to 80°C",
+      "standards": "ISO 5211, NAMUR, IEC 61508 (confirm)",
+      "sizeRange": "N/A",
+      "material": "N/A",
+      "endConnections": "N/A"
+    },
+    "applications": [
+      "Emergency shutdown valves",
+      "Large ball & butterfly valves",
+      "Pipeline automation",
+      "Offshore applications",
+      "Critical service"
+    ],
+    "image": "/images/products/scotch-yoke-actuator.jpg"
+  },
+  {
+    "id": "cryogenic-ball-valve-316ss",
+    "name": "Cryogenic Ball Valve",
+    "slug": "cryogenic-ball-valve-316ss",
+    "category": "Ball Valves",
+    "shortDescription": "Cryogenic service ball valve for LNG/LPG applications",
+    "description": "Specially designed ball valve for cryogenic applications down to -196°C. Extended bonnet design protects stem seals from extreme cold. Fire-safe and suitable for LNG, liquid nitrogen, and other cryogenic fluids.",
+    "features": [
+      "Extended bonnet design",
+      "Full penetration welds",
+      "Fire-safe certification (confirm)",
+      "Low-temperature materials",
+      "Degreased & gas-free",
+      "Emergency seal injection"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 600",
+      "sizeRange": "1/2\" - 12\"",
+      "material": "316/316L SS, Duplex SS",
+      "endConnections": "Flanged, Butt Weld",
+      "temperature": "-196°C to 50°C",
+      "standards": "BS 6364, ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "LNG terminals",
+      "Liquid nitrogen",
+      "Liquid oxygen",
+      "Ethylene plants",
+      "Air separation units"
+    ],
+    "image": "/images/products/cryogenic-ball-valve.jpg"
+  },
+  {
+    "id": "segment-ball-valve-v-port",
+    "name": "V-Port Segment Ball Valve",
+    "slug": "segment-ball-valve-v-port",
+    "category": "Control Valves",
+    "shortDescription": "V-port segment ball valve for control and throttling",
+    "description": "Characterized V-port segment ball valve for precise flow control and throttling. Excellent for slurry, fiber, and high-viscosity applications. Linear flow characteristics with minimal pressure drop.",
+    "features": [
+      "Characterized V-port",
+      "Linear flow curve",
+      "Self-cleaning design",
+      "Shear gate action",
+      "Low pressure drop",
+      "Bi-directional shut-off"
+    ],
+    "specifications": {
+      "pressureClass": "Class 150 - 300",
+      "sizeRange": "2\" - 48\"",
+      "material": "WCB, CF8M, Duplex",
+      "endConnections": "Flanged, Wafer, Lug",
+      "temperature": "-29°C to 232°C",
+      "standards": "API 609, ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Slurry control",
+      "Pulp & paper",
+      "Mining applications",
+      "Thick media control",
+      "Throttling service"
+    ],
+    "image": "/images/products/v-port-ball-valve.jpg"
+  },
+  {
+    "id": "diaphragm-valve-weir-type",
+    "name": "Weir-Type Diaphragm Valve",
+    "slug": "diaphragm-valve-weir-type",
+    "category": "Diaphragm Valves",
+    "shortDescription": "Diaphragm valve for corrosive and sanitary service",
+    "description": "Weir-type diaphragm valve with flexible elastomer diaphragm. Ideal for corrosive chemicals and sanitary applications. No packing glands eliminate potential leak paths. FDA-compliant materials available.",
+    "features": [
+      "No packing glands",
+      "Dead-end service capable",
+      "FDA-compliant materials",
+      "PTFE or EPDM diaphragms",
+      "Smooth flow path",
+      "Self-draining design"
+    ],
+    "specifications": {
+      "pressureClass": "Up to 150 PSI",
+      "sizeRange": "1/2\" - 12\"",
+      "material": "Cast Iron, Ductile Iron, PVC, PVDF",
+      "endConnections": "Flanged, Threaded, Tube/Clamp",
+      "temperature": "-10°C to 150°C",
+      "standards": "ASME B16.34 (confirm)"
+    },
+    "applications": [
+      "Chemical processing",
+      "Pharmaceutical",
+      "Food & beverage",
+      "Water treatment",
+      "Corrosive service"
+    ],
+    "image": "/images/products/diaphragm-valve.jpg"
+  },
+  {
+    "id": "ball-valve-subsea-api-6d",
+    "name": "Subsea Ball Valve - API 6D",
+    "slug": "ball-valve-subsea-api-6d",
+    "category": "Ball Valves",
+    "shortDescription": "API 6D subsea ball valve for offshore applications",
+    "description": "Fully welded body trunnion ball valve designed for subsea applications. Meets API 6D, API 6DSS, and API 17D requirements. Features double block and bleed capability, emergency sealant injection, and ROV interface.",
+    "features": [
+      "Fully welded body",
+      "Double block & bleed",
+      "Emergency seal injection",
+      "ROV interface capability",
+      "Deep water rated",
+      "Subsea qualified materials (confirm)"
+    ],
+    "specifications": {
+      "pressureClass": "Class 600 - 2500",
+      "sizeRange": "2\" - 36\"",
+      "material": "F22, F316, Duplex, Super Duplex",
+      "endConnections": "Butt Weld, Hub",
+      "temperature": "-29°C to 121°C",
+      "standards": "API 6D, API 6DSS, API 17D, NACE MR0175 (confirm)"
+    },
+    "applications": [
+      "Subsea pipelines",
+      "Offshore production",
+      "Deepwater service",
+      "Subsea manifolds",
+      "Christmas trees"
+    ],
+    "image": "/images/products/subsea-ball-valve.jpg"
+  }
+]

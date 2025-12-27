@@ -1,0 +1,122 @@
+[
+    {
+        "title": "Major Oil & Gas Pipeline Expansion",
+        "client": "Confidential Energy Company",
+        "location": "Texas, USA",
+        "year": "2023",
+        "scope": "Supply of 500+ gate valves and ball valves for a natural gas pipeline expansion project",
+        "products": [
+            "Gate Valves Class 600",
+            "Trunnion Ball Valves",
+            "Check Valves"
+        ],
+        "challenge": "Tight delivery schedule with stringent API 6D requirements and full material traceability",
+        "solution": "Coordinated with manufacturing partners to expedite production while maintaining quality. Provided complete documentation packages and third-party inspection.",
+        "results": [
+            "On-time delivery achieved",
+            "Zero defect reports",
+            "Client awarded follow-on contracts"
+        ],
+        "image": "/images/projects/pipeline-project.jpg"
+    },
+    {
+        "title": "Refinery Turnaround Support",
+        "client": "Major Refinery - Gulf Coast",
+        "location": "Louisiana, USA",
+        "year": "2024",
+        "scope": "Emergency valve replacement and refurbishment services during planned turnaround",
+        "products": [
+            "Globe Valves",
+            "Butterfly Valves",
+            "Safety Relief Valves"
+        ],
+        "challenge": "Critical path activities with zero tolerance for delays during turnaround window",
+        "solution": "Pre-positioned inventory, 24/7 support team, expedited testing and certification",
+        "results": [
+            "Turnaround completed on schedule",
+            "15% cost savings vs. original estimates",
+            "Established preferred vendor status"
+        ],
+        "image": "/images/projects/refinery-turnaround.jpg"
+    },
+    {
+        "title": "Water Treatment Facility Upgrade",
+        "client": "Municipal Water Authority",
+        "location": "Texas, USA",
+        "year": "2023",
+        "scope": "Large diameter butterfly valves for new water treatment and distribution system",
+        "products": [
+            "Butterfly Valves 24\"-60\"",
+            "Check Valves",
+            "Actuators"
+        ],
+        "challenge": "Large sizes, NSF-61 compliance, and seismic certification requirements",
+        "solution": "Sourced specialized manufacturers with required certifications. Coordinated factory testing and third-party witness inspections.",
+        "results": [
+            "NSF-61 certified products delivered",
+            "Passed hydrostatic and seismic tests",
+            "Project completed under budget"
+        ],
+        "image": "/images/projects/water-treatment.jpg"
+    },
+    {
+        "title": "Chemical Plant Expansion",
+        "client": "Specialty Chemicals Manufacturer",
+        "location": "Texas, USA",
+        "year": "2023",
+        "scope": "Exotic alloy valves for corrosive chemical service including HF alkylation unit",
+        "products": [
+            "Hastelloy Ball Valves",
+            "Monel Globe Valves",
+            "Diaphragm Valves"
+        ],
+        "challenge": "Exotic materials (Hastelloy, Monel), NACE compliance, and specialized testing requirements",
+        "solution": "Partnered with specialty valve manufacturers. Provided complete PMI testing and advanced NDT inspection.",
+        "results": [
+            "100% PMI verification completed",
+            "NACE MR0175 compliance certified (confirm)",
+            "Zero leaks in commissioning"
+        ],
+        "image": "/images/projects/chemical-plant.jpg"
+    },
+    {
+        "title": "Offshore Platform Valve Package",
+        "client": "Offshore E&P Operator",
+        "location": "Gulf of Mexico",
+        "year": "2024",
+        "scope": "Complete valve package for offshore production platform including subsea-rated valves",
+        "products": [
+            "Subsea Ball Valves",
+            "Trunnion Ball Valves",
+            "Pneumatic Actuators"
+        ],
+        "challenge": "Subsea qualification, API 6A/6D compliance, and marine coating requirements",
+        "solution": "Coordinated subsea testing at certified facility. Managed marine coating application and inspection.",
+        "results": [
+            "API 6DSS qualification achieved",
+            "Subsea testing completed successfully",
+            "Platform started production on schedule"
+        ],
+        "image": "/images/projects/offshore-platform.jpg"
+    },
+    {
+        "title": "Power Plant Boiler Feed System",
+        "client": "Combined Cycle Power Plant",
+        "location": "Texas, USA",
+        "year": "2023",
+        "scope": "High-pressure, high-temperature valves for boiler feed water system",
+        "products": [
+            "Globe Valves Class 1500",
+            "Check Valves",
+            "Control Valves"
+        ],
+        "challenge": "High pressure/temperature conditions (2500 PSI, 650°F), tight tolerances, and critical service",
+        "solution": "Selected valves with stellite hard-facing and extended warranties. Coordinated witnessed testing at manufacturer.",
+        "results": [
+            "All hydrostatic tests passed at 1.5x design pressure",
+            "Plant achieved 99.5% availability first year",
+            "Valves performing beyond warranty period with zero failures"
+        ],
+        "image": "/images/projects/power-plant.jpg"
+    }
+]

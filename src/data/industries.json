@@ -1,0 +1,68 @@
+[
+    {
+        "name": "Oil & Gas",
+        "description": "Valves for upstream, midstream, and downstream applications",
+        "icon": "oil-rig",
+        "applications": [
+            "Pipeline transmission",
+            "Refining & petrochemical",
+            "Offshore production",
+            "Gas processing"
+        ]
+    },
+    {
+        "name": "Chemical Processing",
+        "description": "Reliable solutions for corrosive and high-purity chemical service",
+        "icon": "beaker",
+        "applications": [
+            "Specialty chemicals",
+            "Fertilizers",
+            "Polymers",
+            "Acids & caustics"
+        ]
+    },
+    {
+        "name": "Power Generation",
+        "description": "High-performance valves for thermal and combined cycle plants",
+        "icon": "lightning",
+        "applications": [
+            "Steam systems",
+            "Cooling water",
+            "Boiler feed",
+            "Emissions control"
+        ]
+    },
+    {
+        "name": "Water & Wastewater",
+        "description": "Durable valves for municipal and industrial water systems",
+        "icon": "droplet",
+        "applications": [
+            "Water treatment",
+            "Distribution systems",
+            "Wastewater treatment",
+            "Desalination"
+        ]
+    },
+    {
+        "name": "Mining & Minerals",
+        "description": "Heavy-duty valves for abrasive slurry and tailings service",
+        "icon": "mountain",
+        "applications": [
+            "Slurry transport",
+            "Tailings management",
+            "Process water",
+            "Mineral processing"
+        ]
+    },
+    {
+        "name": "Pulp & Paper",
+        "description": "Valves engineered for pulp, paper, and fiber applications",
+        "icon": "file",
+        "applications": [
+            "Pulp processing",
+            "Paper mills",
+            "Recovery boilers",
+            "Chemical recovery"
+        ]
+    }
+]
