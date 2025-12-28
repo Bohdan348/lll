@@ -55,7 +55,7 @@ export function Footer() {
                         </p>
                         <div className="space-y-2 text-sm text-gray-400">
                             <p>📍 {process.env.NEXT_PUBLIC_BUSINESS_ADDRESS || 'Houston, TX, United States'}</p>
-                            <p>📞 {process.env.NEXT_PUBLIC_CONTACT_PHONE || '+1 (555) 123-4567'}</p>
+                            <p>📞 {process.env.NEXT_PUBLIC_CONTACT_PHONE || '+1 (917) 599-4567'}</p>
                             <p>📧 {process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@langgevalve.com'}</p>
                         </div>
                     </div>
